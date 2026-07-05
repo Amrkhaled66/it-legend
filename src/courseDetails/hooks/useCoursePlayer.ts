@@ -5,9 +5,9 @@ type UseCoursePlayerProps = {
 };
 
 type UseCoursePlayerReturn = {
-    videoRef: React.RefObject<HTMLVideoElement>;
-    playerContainerRef: React.RefObject<HTMLDivElement>;
-    stickyWrapperRef: React.RefObject<HTMLDivElement>;
+    videoRef: React.RefObject<HTMLVideoElement | null>;
+    playerContainerRef: React.RefObject<HTMLDivElement | null>;
+    stickyWrapperRef: React.RefObject<HTMLDivElement | null>;
     isSticky: boolean;
     isWideMode: boolean;
     isFullscreen: boolean;
